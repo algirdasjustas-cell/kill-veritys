@@ -115,7 +115,9 @@
     <div class="row" style="justify-content:center;margin:14px 0"><button class="big" id="nCreate">CREATE SERVER</button></div>
     <div class="row" style="justify-content:center"><input id="nCode" class="tin code" maxlength="6" placeholder="CODE" autocomplete="off"><button id="nJoin">JOIN</button></div>
     <p class="note" id="nMsg"></p>
-    <p class="note">Your friend needs access to this game page and must be signed in to Claude.</p></div>
+    <div id="nSupa" hidden style="margin-top:10px"><p class="note">Online server (Supabase): paste your Project URL and anon key once. Your friends need the same ones.</p>
+      <input id="nSurl" class="tin" style="width:100%;margin:4px 0" placeholder="https://xxxx.supabase.co" autocomplete="off"><input id="nSkey" class="tin" style="width:100%;margin:4px 0" placeholder="anon public key" autocomplete="off"></div>
+    <p class="note" id="nNote">Your friend needs to open the same game page.</p></div>
   <div id="nB" hidden><p class="sub" style="margin:0">Server code</p><div class="bigcode" id="nShow"></div><div class="row" style="justify-content:center"><button id="nCopy">Copy code</button></div>
     <h3>Players</h3><div id="nPlayers" class="nplist"></div><p class="note" id="nInfo"></p>
     <div class="row" style="justify-content:center;margin-top:12px"><button class="big" id="nStart">START</button><button id="nLeave">Leave server</button></div></div>
